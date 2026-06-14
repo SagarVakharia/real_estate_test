@@ -1,0 +1,94 @@
+.Header{
+    border-bottom: 1px solid white;
+}
+
+.FirstHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #dcdcdc;
+    margin-left: 86px;
+    width: 85%;
+    height: 90px;
+    padding: 23px, 99px, 23px, 101px;
+  }
+  
+  .HeaderLogo {
+    margin-top: 15px;
+    margin-left: 75px;
+    height: 35px;
+  }
+  .NavItems {
+    margin-right: 31rem;
+    margin-top: 25px;
+    border: none;
+    outline: none;
+  }
+  
+  .NavItems select {
+    border: none;
+    margin-right: 15px;
+    cursor: pointer;
+  }
+  
+  .GeneralContainer {
+    margin-top: 20px;
+    margin-right: 75px;
+  }
+  
+  .GeneralContainer img {
+    margin-right: 15px;
+    height: 2.3rem;
+    cursor: pointer;
+  }
+  
+  
+  /************************************* Header Second Part ****************************************/
+  
+  .SecondHeader {
+    display: flex;
+    color: black;
+    margin-top: 30px;
+    background-color: white;
+  }
+  
+  .HomeButton {
+    border: none;
+    outline: none;
+    font-size: 9px;
+    cursor: pointer;
+    margin-left: 45px;
+    background-color: white;
+  }
+  .OverviewButton1 {
+    border: none;
+    outline: none;
+    font-size: 9px;
+    cursor: pointer;
+    margin-left: 50px;
+    background-color: white;
+  }
+  .Heading {
+    margin-left: 50px;
+    gap: 8px;
+  }
+  
+  .OverviewButton2 {
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 13px;
+    padding: 6px 17px;
+    margin-left: 50px;
+    cursor: pointer;
+    background-color: #0C1A4B;
+  }
+  
+  .ContactsButton {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 13px;
+    padding: 6px 17px;
+    background-color: white;
+  }
+  
