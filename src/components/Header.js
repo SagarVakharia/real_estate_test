@@ -40,16 +40,16 @@ const Header = () => {
       </div>
 
         {/* Sub Header  */}
-      <div style={{marginLeft: "115px"}}>
-      <div className="SecondHeader">
-        <button className="HomeButton">Home</button>
-        <button className="OverviewButton1">Overview</button>
-      </div>
-      <h3 className="Heading">Welcome to Druce</h3>
-      <div className="SecondHeader">
-        <button className="OverviewButton2">Overview</button>
-        <button className="ContactsButton">Contacts</button>
-      </div>
+      <div className="HeaderContent">
+        <div className="SecondHeader">
+          <button className="HomeButton">Home</button>
+          <button className="OverviewButton1">Overview</button>
+        </div>
+        <h3 className="Heading">Welcome to Druce</h3>
+        <div className="SecondHeader">
+          <button className="OverviewButton2">Overview</button>
+          <button className="ContactsButton">Contacts</button>
+        </div>
       </div>
     </div>
   );

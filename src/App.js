@@ -8,137 +8,84 @@ import Card from "./components/Card";
 import PromotedCard from "./components/PromotedCard";
 
 function App() {
+  const scrollSlider = (sliderId, offset) => {
+    const slider = document.getElementById(sliderId);
+    if (slider) {
+      slider.scrollLeft += offset;
+    }
+  };
+
   return (
-    <div className="">
+    <div>
       <Header />
-      <div style={{ background: "rgb(250, 249, 246)" }}>
-        <div style={{ display: "flex", background: "rgb(250, 249, 246)" }}>
-          <h2 style={{ marginLeft: "234px", fontWeight:"500" }}>Your Selling Properties</h2>
-          <button
-            style={{
-              backgroundColor: "#0C1A4B",
-              color: "white",
-              height: "50px",
-              marginLeft: "560px",
-              marginTop: "10px",
-              borderRadius: "4px",
-              borderStyle: "none",
-              cursor: "pointer",
-            }}
-          >
-            Book a Market Appraisal
-          </button>
-        </div>
+      <div className="page-wrapper">
+        <section className="section-heading-row">
+          <h2>Your Selling Properties</h2>
+          <button className="section-btn">Book a Market Appraisal</button>
+        </section>
 
-
-        {/* First Carousel Starts */}
-        <div className="App">
-          {/* Left Button 1  */}
+        <div className="carousel-row">
           <button
             className="left_slide_btn"
-            onClick={(e) => {
-              const slider = document.getElementById("slider-2");
-              console.log(e);
-              if (
-                e.target.matches(".left_slide_btn") ||
-                e.target.closest(".left_slide_btn")
-              ) {
-                slider.scrollLeft -= 220;
-              }
-            }}
+            onClick={() => scrollSlider("slider-2", -220)}
           >
             ＜
           </button>
-          <div className="all-cards" id="slider-2">
-            <Card data={Image1} alt="" />
-            <Card data={Image2} alt="" />
-            <Card data={Image3} alt="" />
-            <Card data={Image1} alt="" />
-            <Card data={Image2} alt="" />
-            <Card data={Image3} alt="" />
-            <Card data={Image1} alt="" />
-            <Card data={Image3} alt="" />
-            <Card data={Image2} alt="" />
-            <Card data={Image1} alt="" />
+
+          <div className="slider-container">
+            <div className="all-cards" id="slider-2">
+              <Card data={Image1} alt="" />
+              <Card data={Image2} alt="" />
+              <Card data={Image3} alt="" />
+              <Card data={Image1} alt="" />
+              <Card data={Image2} alt="" />
+              <Card data={Image3} alt="" />
+              <Card data={Image1} alt="" />
+              <Card data={Image3} alt="" />
+              <Card data={Image2} alt="" />
+              <Card data={Image1} alt="" />
+            </div>
           </div>
-          {/* Right Button 1  */}
+
           <button
             className="right_slide_btn"
-            onClick={(e) => {
-              const slider = document.getElementById("slider-2");
-              if (
-                e.target.matches(".right_slide_btn") ||
-                e.target.closest(".right_slide_btn")
-              ) {
-                slider.scrollLeft += 220;
-              }
-            }}
+            onClick={() => scrollSlider("slider-2", 220)}
           >
             ＞
           </button>
         </div>
-        <br />
-        <div style={{ display: "flex" }}>
-          <h2 style={{ marginLeft: "234px", fontWeight:"500"}}>Your Lettings Properties</h2>
-          <button
-            style={{
-              backgroundColor: "#0C1A4B",
-              color: "white",
-              height: "50px",
-              marginLeft: "547px",
-              marginTop: "10px",
-              borderRadius: "4px",
-              borderStyle: "none",
-              cursor: "pointer",
-            }}
-          >
-            Book a Market Appraisal
-          </button>
-        </div>
-        
 
+        <section className="section-heading-row">
+          <h2>Your Lettings Properties</h2>
+          <button className="section-btn">Book a Market Appraisal</button>
+        </section>
 
-        {/* Second Carousel Starts */}
-        <div className="App">
-          {/* Left Button 2  */}
+        <div className="carousel-row">
           <button
             className="left_slide_btn"
-            onClick={(e) => {
-              const slider = document.getElementById("slider-3");
-              if (
-                e.target.matches(".left_slide_btn") ||
-                e.target.closest(".left_slide_btn")
-              ) {
-                slider.scrollLeft -= 220;
-              }
-            }}
+            onClick={() => scrollSlider("slider-3", -220)}
           >
             ＜
           </button>
-          <div className="all-cards" id="slider-3">
-            <PromotedCard data={Image1} alt="" />
-            <PromotedCard data={Image2} alt="" />
-            <PromotedCard data={Image3} alt="" />
-            <PromotedCard data={Image1} alt="" />
-            <PromotedCard data={Image2} alt="" />
-            <PromotedCard data={Image3} alt="" />
-            <PromotedCard data={Image1} alt="" />
-            <PromotedCard data={Image2} alt="" />
-            <PromotedCard data={Image3} alt="" />
-            <PromotedCard data={Image1} alt="" />
+
+          <div className="slider-container">
+            <div className="all-cards" id="slider-3">
+              <PromotedCard data={Image1} alt="" />
+              <PromotedCard data={Image2} alt="" />
+              <PromotedCard data={Image3} alt="" />
+              <PromotedCard data={Image1} alt="" />
+              <PromotedCard data={Image2} alt="" />
+              <PromotedCard data={Image3} alt="" />
+              <PromotedCard data={Image1} alt="" />
+              <PromotedCard data={Image2} alt="" />
+              <PromotedCard data={Image3} alt="" />
+              <PromotedCard data={Image1} alt="" />
+            </div>
           </div>
-          {/* Right Button 2  */}
+
           <button
             className="right_slide_btn"
-            onClick={(e) => {
-              const slider = document.getElementById("slider-3");
-              if (
-                e.target.matches(".right_slide_btn") ||
-                e.target.closest(".right_slide_btn")
-              ) {
-                slider.scrollLeft += 220;
-              }
-            }}
+            onClick={() => scrollSlider("slider-3", 220)}
           >
             ＞
           </button>
@@ -147,4 +94,6 @@ function App() {
     </div>
   );
 }
+
 export default App;
+

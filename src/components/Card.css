@@ -1,57 +1,140 @@
 .card {
-    display: flex;
-    width: 30%;
-    flex-shrink: 0;
-    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1),
-      0 4px 6px -4px rgba(225, 223, 223, 0.1);
+  display: flex;
+  flex-direction: column;
+  min-width: 280px;
+  max-width: 320px;
+  flex: 0 0 auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1),
+    0 4px 6px -4px rgba(225, 223, 223, 0.1);
+  background: #ffffff;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.image-block {
+  position: relative;
+  display: inline-block;
+}
+
+.img-container {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-share {
+  position: absolute;
+  right: 0.25rem;
+  top: 0.6rem;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.card-badge {
+  position: absolute;
+  left: 0.5rem;
+  bottom: -0.5rem;
+  min-width: 90px;
+  background-color: white;
+  color: orange;
+  text-align: center;
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.status-pill {
+  margin: 1rem 1rem 0;
+  width: fit-content;
+  background-color: #1e7d33;
+  color: white;
+  text-align: center;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.9rem;
+  border-radius: 999px;
+}
+
+.title-text {
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: left;
+  margin-bottom: 0.5rem;
+}
+
+.loc-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.loc-image {
+  width: 14px;
+  height: 14px;
+}
+
+.address {
+  text-align: left;
+  color: grey;
+  font-weight: 500;
+  font-size: 12px;
+  margin: 0;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.icons > img {
+  width: 18px;
+  height: 18px;
+}
+
+.icons > p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.price {
+  text-align: left;
+  font-size: 16px;
+  margin: 15px 0 1rem;
+  font-weight: 600;
+}
+
+.container {
+  padding: 1rem 1rem 1.25rem;
+}
+
+@media screen and (max-width: 640px) {
+  .card {
+    min-width: 85%;
+    max-width: 85%;
   }
-  .container {
-    padding: 0px 18px;
-  }
-  .img-container {
-    width: 100%;
-    height: auto;
-  }
-  .share-btn {
-    display: absolute;
-  }
-  .title-text {
-    font-size: 1rem;
-    font-weight: 300;
-    text-align: left;
-    margin-bottom: 0px;
-  }
-  .loc-container {
-    display: flex;
-    align-items: center;
-  }
-  .loc-image {
-    width: 10px;
-    height: 15px;
-    margin-right: 5px;
-  }
+
   .address {
-    text-align: left;
-    color: grey;
-    font-weight: 500;
-    font-size: 12px;
+    font-size: 11px;
   }
-  .icons {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .icons > img {
-    width: 18px;
-    height: 18px;
-  }
-  .icons > p {
-    margin-right: 5px;
-    font-size: 13px;
-  }
+
   .price {
-    text-align: left;
-    font-size: 16px;
-    margin: 15px 0px;
+    font-size: 15px;
   }
+}
+
+@media screen and (max-width: 420px) {
+  .card {
+    min-width: 90%;
+    max-width: 90%;
+  }
+}
   
